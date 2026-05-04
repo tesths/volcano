@@ -1,0 +1,45 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "火山喷发的成因及作用" [level=1] [ref=e5]
+    - paragraph [ref=e6]: 用一张整山剖面，同时展示岩浆腔、主通道、火山口与坡面熔岩流。
+  - article [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - heading "休眠剖面" [level=2] [ref=e10]
+        - paragraph [ref=e11]: 岩浆腔仍有余热，但上升通道基本封闭，山体处于安静状态。
+      - generic [ref=e12]: 低压状态
+    - generic [ref=e13]:
+      - generic "火山剖面动画场景" [ref=e15]:
+        - img
+        - generic [ref=e16]: 剖面场景：休眠剖面
+        - generic [ref=e17]: 火山口
+        - generic [ref=e18]: 主通道
+        - generic [ref=e19]: 岩浆腔
+        - generic [ref=e20]: 坡面熔岩流
+        - generic [ref=e21]:
+          - generic [ref=e22]: 内部
+          - generic [ref=e23]: 地表
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - term [ref=e28]: 羽流
+              - definition [ref=e29]: 山顶仅有微弱热雾
+            - generic [ref=e30]:
+              - term [ref=e31]: 地表
+              - definition [ref=e32]: 外坡没有熔岩外流
+            - generic [ref=e33]:
+              - term [ref=e34]: 震动
+              - definition [ref=e35]: 背景性沉降震动
+          - generic [ref=e37]:
+            - generic [ref=e38]: 强度
+            - strong [ref=e39]: 18%
+        - group "喷发状态" [ref=e42]:
+          - button "休眠" [pressed] [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]: 休眠
+          - button "上涌" [ref=e45] [cursor=pointer]:
+            - generic [ref=e46]: 上涌
+          - button "溢流" [ref=e47] [cursor=pointer]:
+            - generic [ref=e48]: 溢流
+          - button "喷发" [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]: 喷发
